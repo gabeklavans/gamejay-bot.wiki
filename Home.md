@@ -1,2 +1,2 @@
-Welcome to the gamejay-bot wiki!
+Welcome to the Gamejay Bot wiki!
 
